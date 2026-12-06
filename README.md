@@ -179,3 +179,169 @@ node set1/n3-file-manager/index.js delete demo.txt
 MARY ROSE A. PURUGGANAN
 
 IV-BSIT C
+
+
+---
+
+# Set 2 - Node.js Programming Activities
+
+**Full Name:** Mary Rose A. Purugganan  
+**Section:** IV-BSIT C  
+**Course:** ELEC 3 - Node.js Programming
+
+## Activities
+
+| Activity | Description | Folder |
+|---|---|---|
+| N4 | Basic HTTP Server | [N4 Folder](set2/n4-server) |
+| N5 | REST-style Courses API | [N5 Folder](set2/n5-api) |
+| N6 | Middleware and API Testing | [N6 Folder](set2/n6-middleware) |
+
+## N4 - Basic HTTP Server
+
+This activity demonstrates a basic web server using
+the built-in HTTP module of Node.js. It supports
+different pages and handles invalid URLs.
+
+### How to Run
+
+```bash
+cd set2/n4-server
+node index.js
+```
+
+Open http://localhost:8000 in a browser.
+
+### Screenshots
+
+**Home Page**
+
+![Home](set2/n4-server/screenshots/n4_home.png)
+
+**About Page**
+
+![About](set2/n4-server/screenshots/n4_about.png)
+
+**Contact Page**
+
+![Contact](set2/n4-server/screenshots/n4_contact.png)
+
+**404 Page**
+
+![404](set2/n4-server/screenshots/n4_404.png)
+
+---
+
+## N5 - REST-style Courses API
+
+This activity demonstrates GET, POST, PUT, and DELETE
+requests using Node.js and Express. The course records
+are stored in an array.
+
+### How to Run
+
+```bash
+cd set2/n5-api
+npm ci
+node index.js
+```
+
+### API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /api/courses | Get all courses |
+| GET | /api/courses/:id | Get a specific course |
+| POST | /api/courses | Add a course |
+| PUT | /api/courses/:id | Update a course |
+| DELETE | /api/courses/:id | Delete a course |
+
+[View API Documentation](set2/n5-api/README.md)
+
+### Screenshots
+
+**GET All Courses**
+
+![GET All](set2/n5-api/screenshots/n5_get_all_courses.png)
+
+**GET Single Course**
+
+![GET Single](set2/n5-api/screenshots/n5_get_single_course.png)
+
+**POST Course**
+
+![POST](set2/n5-api/screenshots/n5_post_course.png)
+
+**PUT Course**
+
+![PUT](set2/n5-api/screenshots/n5_put_course.png)
+
+**DELETE Course**
+
+![DELETE](set2/n5-api/screenshots/n5_delete_course.png)
+
+**Course Not Found**
+
+![404](set2/n5-api/screenshots/n5_course_not_found.png)
+
+---
+
+## N6 - Middleware and API Testing
+
+This activity extends the Courses API by adding
+custom logger and JSON middleware. The logger
+displays the HTTP method, URL, date, and time
+of incoming requests.
+
+### How to Run
+
+```bash
+cd set2/n6-middleware
+npm ci
+node index.js
+```
+
+Use Postman to test the API endpoints.
+
+### Screenshots
+
+**GET All Courses**
+
+![GET All](set2/n6-middleware/screenshots/n6_get_all_courses.png)
+
+**GET Single Course**
+
+![GET Single](set2/n6-middleware/screenshots/n6_get_single_course.png)
+
+**POST Course**
+
+![POST](set2/n6-middleware/screenshots/n6_post_course.png)
+
+**PUT Course**
+
+![PUT](set2/n6-middleware/screenshots/n6_put_course.png)
+
+**DELETE Course**
+
+![DELETE](set2/n6-middleware/screenshots/n6_delete_course.png)
+
+**Logger Output**
+
+![Logger](set2/n6-middleware/screenshots/n6_logger_output.png)
+
+### Written Explanation
+
+[View N6 Answers](set2/n6-middleware/N6_answers.docx)
+
+## Technologies Used
+
+- Node.js
+- JavaScript
+- Express
+- Postman
+- VSCodium
+- Git and GitHub
+
+## Learning Reference
+
+[Node.js Crash Course - Traversy Media](https://www.youtube.com/watch?v=32M1al-Y6Ag)
